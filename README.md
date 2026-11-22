@@ -1,4 +1,4 @@
-# Omar Owais (`Jk-7bod7`)
+# JK (`Jk-7bod7`)
 
 **Automation & Integration Engineer | Workflow Architecture & Reliability**
 
