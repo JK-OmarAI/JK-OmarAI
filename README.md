@@ -1,40 +1,54 @@
 # JK (`Jk-7bod7`)
 
-**Automation & Integration Engineer | Workflow Architecture & Reliability**
+**Automation & Systems Architect | Workflow Reliability & Backend Engineering**
 
-Applied software engineer specializing in resilient webhook pipelines, workflow automation, API integration, and containerized development stacks.
+Applied software engineer specializing in resilient webhook pipelines, workflow automation (n8n), backend microservices (Node.js, Docker), and defense-in-depth API security.
 
 ---
 
-## 🚀 Featured Engineering Project
+## 🚀 Featured Engineering Portfolio Projects
 
-### [WordPress Contact Form 7 → n8n CRM Integration Lab](https://github.com/Jk-7bod7/wordpress-cf7-n8n-crm-integration-lab)
+### 1. [Intelligent Lead-to-CRM Automation System](https://github.com/Jk-7bod7/ai-agent-workflow-demo)
 
-> **Classification:** *Independent Local Reference Implementation (Synthetic Data & Local Mock CRM)*
+> **Classification:** *Independent Reference Implementation (Synthetic Data & Local Mock CRM)*
 
-A fault-tolerant form intake architecture connecting WordPress Contact Form 7 to n8n and an internal Python FastAPI + SQLite mock CRM, verified with local email delivery via Mailpit:
+A fault-tolerant B2B inbound lead qualification and triage pipeline built with n8n, Node.js, and persistent SQLite in WAL mode:
 
-- **Durable Local Outbox:** MySQL/MariaDB queue buffers submissions on downstream failure with bounded exponential backoff retries.
-- **Authenticated Webhooks:** Mutual header authentication (`X-Webhook-Secret`) with strict schema validation.
-- **Idempotency & Deduplication:** Cryptographic UUIDv4 keys ensure zero duplicate lead insertions on replay.
-- **Local Sandbox Verification:** 100% of lead notifications captured locally in Mailpit without external email transmission.
-- **Testing:** 10/10 automated integration tests pass, with end-to-end browser execution verified via Chrome DevTools Protocol.
+- **Fail-Closed Intake:** Webhook endpoint enforces shared token authentication and 256 KB streaming request body bounds.
+- **Cryptographic Deduplication:** Deterministic SHA-256 fingerprinting prevents duplicate CRM entries and redundant sales outreach.
+- **Priority Scoring & SLA Deadlines:** Dynamic triage (Tier P1/P2/P3) with millisecond UTC response deadlines and automated escalation monitoring.
+- **Resilience & Quarantine:** Exponential retry recovery for downstream outages and a persistent Dead Letter Queue (DLQ) for malformed submissions.
+- **Verified Testing:** 9 automated QA test suites covering unit, integration, negative security, and live containerized Docker + n8n HTTP execution.
 
-**Tech Stack:** WordPress 6.6 • Contact Form 7 • n8n 2.46 • Python 3.11 • FastAPI • SQLite • MariaDB 11.4 • Docker Compose • Mailpit
+**Tech Stack:** n8n • Node.js 22 LTS • SQLite (WAL) • Docker Compose • REST APIs • SHA-256
 
-👉 **[View Repository & Implementation Details →](https://github.com/Jk-7bod7/wordpress-cf7-n8n-crm-integration-lab)**
+👉 **[View Lead-to-CRM Repository →](https://github.com/Jk-7bod7/ai-agent-workflow-demo)**
+
+---
+
+### 2. [Intelligent AP Invoice Audit & Fraud Prevention Pipeline](https://github.com/Jk-7bod7/smart-invoice-audit-pipeline)
+
+> **Classification:** *Independent Reference Implementation (Synthetic Data & Local Mock ERP)*
+
+An automated Accounts Payable (AP) invoice screening and fraud detection engine built with n8n, Node.js 24 LTS, and an isolated Mock ERP service:
+
+- **Mathematical Integrity Engine:** Reconciles line-item quantities, prices, subtotals, and sales taxes within $0.01 precision.
+- **Two-Way PO Matching:** Reconciles incoming invoices against ERP purchase orders with configurable ±1% tolerance thresholds.
+- **BEC Fraud & Bank Verification:** Validates invoice remittance bank routing against the verified vendor master record, escalating account tampering to fraud review.
+- **Cryptographic Idempotency:** SHA-256 material-content vectors identify exact replays and reject conflicting resubmissions with HTTP 409.
+- **Automated Triage:** Routes invoices into `AUTO_APPROVED` (simulation), `MANUAL_AUDIT_REQUIRED`, or `REJECTED_FRAUD_ALERT`.
+- **Verified Testing:** 8 automated test suites passing 100%, including 11 live containerized Docker + n8n HTTP scenarios.
+
+**Tech Stack:** n8n (17-node graph) • Node.js 24 LTS • Docker Compose • Isolated Mock ERP • API Security
+
+👉 **[View Invoice Audit Repository →](https://github.com/Jk-7bod7/smart-invoice-audit-pipeline)**
 
 ---
 
 ## 🛠️ Technical Competencies
 
-- **Automation & Integrations:** n8n Workflow Automation, Webhook Intake Architecture, REST API Design, Idempotent Processing, Outbox Patterns, Error Handling & Retries
-- **Backend & Languages:** Python (FastAPI, Uvicorn, Pydantic, unittest), PHP, SQL, Bash / PowerShell
-- **Databases & Stores:** SQLite, MariaDB / MySQL, Relational Schema Design
-- **Infrastructure & DevOps:** Docker, Docker Compose, Linux, Git Version Control, Mailpit Local SMTP
-
----
-
-## 📚 Academic & Research Projects
-
-- **[crop-monitoring-cv](https://github.com/Jk-7bod7/crop-monitoring-cv):** Computer vision pipeline for plant health monitoring based on HSV color space segmentation of leaf imagery.
+- **Automation & Workflow Systems:** n8n Workflow Architecture, Webhook Intake Design, Idempotent Processing, Outbox Patterns, Retry & Backoff Logic, Dead Letter Queues (DLQ).
+- **Backend & APIs:** Node.js (v22/v24 LTS), REST API Design, Express, Stream-Level Request Limiting, Fail-Closed Authentication.
+- **Security & Data Integrity:** Cryptographic Hashing (SHA-256), STRIDE Threat Modeling, Negative Security Testing, Input Sanitization, Secret Segregation.
+- **Databases & Storage:** SQLite (WAL mode), Data Normalization, Relational Schema Design, Transient vs. Durable Store Architecture.
+- **Infrastructure & Testing:** Docker, Docker Compose, Linux / WSL2, Git Version Control, Automated QA Test Harnesses.
