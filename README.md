@@ -1,4 +1,4 @@
-# JK (`Jk-7bod7`)
+# JK (`JK-OmarAI`)
 
 **Automation & Systems Architect | Workflow Reliability & Backend Engineering**
 
@@ -10,7 +10,7 @@ Applied software engineer specializing in resilient webhook pipelines, workflow 
 
 ## 🚀 Featured Engineering Portfolio Projects
 
-### 1. [Intelligent Lead-to-CRM Automation System](https://github.com/Jk-7bod7/ai-agent-workflow-demo)
+### 1. [Intelligent Lead-to-CRM Automation System](https://github.com/JK-OmarAI/ai-agent-workflow-demo)
 
 > **Classification:** *Independent Reference Implementation (Synthetic Data & Local Mock CRM)*
 
@@ -24,11 +24,11 @@ A fault-tolerant B2B inbound lead qualification and triage pipeline built with n
 
 **Tech Stack:** n8n • Node.js 22 LTS • SQLite (WAL) • Docker Compose • REST APIs • SHA-256
 
-👉 **[View Lead-to-CRM Repository →](https://github.com/Jk-7bod7/ai-agent-workflow-demo)**
+👉 **[View Lead-to-CRM Repository →](https://github.com/JK-OmarAI/ai-agent-workflow-demo)**
 
 ---
 
-### 2. [Intelligent AP Invoice Audit & Fraud Prevention Pipeline](https://github.com/Jk-7bod7/smart-invoice-audit-pipeline)
+### 2. [Intelligent AP Invoice Audit & Fraud Prevention Pipeline](https://github.com/JK-OmarAI/smart-invoice-audit-pipeline)
 
 > **Classification:** *Independent Reference Implementation (Synthetic Data & Local Mock ERP)*
 
@@ -43,7 +43,7 @@ An automated Accounts Payable (AP) invoice screening and fraud detection engine 
 
 **Tech Stack:** n8n (17-node graph) • Node.js 24 LTS • Docker Compose • Isolated Mock ERP • API Security
 
-👉 **[View Invoice Audit Repository →](https://github.com/Jk-7bod7/smart-invoice-audit-pipeline)**
+👉 **[View Invoice Audit Repository →](https://github.com/JK-OmarAI/smart-invoice-audit-pipeline)**
 
 ---
 
