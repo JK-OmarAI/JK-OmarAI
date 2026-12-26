@@ -54,3 +54,9 @@ An automated Accounts Payable (AP) invoice screening and fraud detection engine 
 - **Security & Data Integrity:** Cryptographic Hashing (SHA-256), STRIDE Threat Modeling, Negative Security Testing, Input Sanitization, Secret Segregation.
 - **Databases & Storage:** SQLite (WAL mode), Data Normalization, Relational Schema Design, Transient vs. Durable Store Architecture.
 - **Infrastructure & Testing:** Docker, Docker Compose, Linux / WSL2, Git Version Control, Automated QA Test Harnesses.
+
+---
+
+## 🎓 Courses & Certificates of Completion
+
+- **AI Engineering Masterclass** — Udemy · 75 hours · completed November 3, 2026. Instructor: Dr. Mahmoud Abdellahi.
